@@ -1,0 +1,6 @@
+{
+  "name": "Jayvardhan & Anushka — Royal Indian Wedding Invitation",
+  "description": "A luxury royal Indian wedding invitation celebrating the union of Jayvardhan and Anushka on 14th December 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
